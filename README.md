@@ -6,7 +6,7 @@ mỗi ngày từng bước học rust , ai biết mẹo hay cách tốt hơn hã
 - Môi trường cần thiết Rustup "https://rustup.rs/" hoặc tạo 1 file có đuôi.rs sẽ hiện lõi thiếu toolchain -> install rustup (sẽ tự động cài đặt và cấu hình) -> Apply
   Cấu trúc khi tạo file của rust
   ten_project/
-├── Cargo.toml
+├── Cargo.tom
 └── src/
     └── main.rs
 
